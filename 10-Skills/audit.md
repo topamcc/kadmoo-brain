@@ -8,6 +8,7 @@ name: אודיט טכני
 description: ציוני אודיט טכני ו-GEO, ביצועים, סכמה, קישורים ובעיות מובילות.
 when_to_use: מצב האתר / מצב הקידום, בריאות אתר, אודיט, ציונים, בעיות לתיקון, GEO. לא לדירוגים או מחקר ביטויים (seo/keywords), לא לחיבורים (seo-setup).
 tool_hints:
+  - prepare_initial_site_audit
   - run_site_audit
   - get_audit_status
   - get_audit_summary

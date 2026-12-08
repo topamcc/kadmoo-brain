@@ -54,8 +54,8 @@ scope: global
 | מחקר שוק מעמיק | [[02-strategy-analytics]] | `deep-research` | deep_research | כרטיס |
 | דוח חודשי | [[02-strategy-analytics]] | `reports` | create_monthly_report | מילולי |
 | תקציב / קרדיטים | [[08-crm-client-success]] | `billing` | get_site_budget_summary, get_user_credits_summary | מיידי |
-| ביקורות | [[08-crm-client-success]] | `reviews` | order_reviews, list_gbp_reviews, reply_gbp_review | כרטיס |
-| פרופיל Google Business | [[08-crm-client-success]] | `reviews` | list_gbp_locations, list_gbp_posts, create_gbp_post | כרטיס |
+| הזמנת ביקורות ובדיקת ההזמנה | [[08-crm-client-success]] | `reviews` | get_reviews_status, list_reviews_pending_approval, order_reviews | כרטיס להזמנה |
+| פרופיל Google Business, סניפים, פוסטים וביקורות שהתקבלו | [[08-crm-client-success]] | `connections` | list_gbp_locations, get_gbp_profile_health, get_gbp_operations, list_gbp_reviews, reply_gbp_review, get_gbp_monthly_posts, create_gbp_post | בחירת סניף ואישור לשינוי |
 | מזכירה AI | [[08-crm-client-success]] | `ai-secretary` | get_ai_secretary_info, complete_ai_secretary_purchase | מילולי |
 | אפיון מתעניין / הדגמת מכירה (Onboarding) | [[01-account-management]] | `sales-discovery` | get_service_packages, get_demo_article, get_demo_ad, select_package, create_payment_link, save_discovery_summary | מילולי / כרטיס תשלום |
 | תקלה / אסקלציה לאנוש (אין כלי) | [[01-account-management]] | `tickets` | create_ticket, list_my_tickets | מיידי |
