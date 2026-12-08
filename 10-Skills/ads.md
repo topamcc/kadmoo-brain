@@ -10,6 +10,8 @@ when_to_use: סטטוס, ביצועים, "איזו מודעה פחות עובד�
 tool_hints:
   - get_ads_budget_context
   - get_campaign_health
+  - get_campaign_group
+  - propose_campaign_group_edit
   - get_ads_connections
   - get_site_integrations_status
   - get_connect_links

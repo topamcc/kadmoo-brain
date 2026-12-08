@@ -9,6 +9,7 @@ description: דירוגי מילות מפתח, מעקב מיקומים, מגמת
 when_to_use: מצב קידום האתר, דירוגים, מילות מפתח, מיקומים בגוגל, Search Console, תיקון תוכן לפי SEO/GEO. לא לחיבורים חדשים (seo-setup), לא לאודיט טכני בלבד (audit), לא לניהול רשימת ביטויים בלבד (keywords).
 tool_hints:
   - get_keyword_rankings
+  - get_public_search_results
   - list_site_keywords
   - suggest_keywords
   - add_keywords
@@ -45,6 +46,7 @@ tool_hints:
 ## זרימה
 0. "מה מצב הקידום?" — קודם `check_seo_setup` + `get_site_integrations_status`, אחר כך `get_audit_summary` + `get_analytics_insights` + `get_keyword_rankings`. בלי אודיט קיים — בקשו אישור ל-`run_site_audit`. חיבור חסר → `get_connect_links`.
 1. דירוגים: `get_keyword_rankings` — הצג deltas וחלוקה; אל תמציא מיקומים.
+   לבקשה על ״תוצאות מהשטח״ או על דירוגים פומביים משתמשים ב־`get_public_search_results`. התוצאות אנונימיות. לדירוג של האתר שנבחר משתמשים בנתוני האתר.
 2. ביטויים: `list_site_keywords` → `suggest_keywords` → בחירת לקוח → `add_keywords` רק אחרי אישור מפורש.
 3. מחקר מעמיק: `start_keyword_discovery` / `start_competitor_keyword_discovery` → מעקב ב-`get_user_discovery_sessions`.
 4. לולאת תיקון: `run_site_audit` / `list_seo_recommendations` → תיקון מאמר (`update_article_content` / regenerate) → `submit_url_to_indexing` → `apply_seo_recommendation` או `dismiss`.

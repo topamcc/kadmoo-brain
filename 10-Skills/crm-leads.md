@@ -9,6 +9,8 @@ description: צפייה ועדכון לידים, כולל איתור הגדרו�
 when_to_use: לידים, פניות, לקוחות פוטנציאליים, עדכון או הוספת ליד, התראות ליד או מייל יעד.
 tool_hints:
   - get_crm_leads_summary
+  - get_crm_workspace_view
+  - propose_crm_workspace_view
   - get_ads_connections
   - update_lead_status
   - create_lead

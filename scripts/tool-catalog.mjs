@@ -4,6 +4,7 @@ import { join } from "node:path";
 
 export const sources = [
   "lib/services/ai-assistant/tool-registry.ts",
+  "lib/services/agent/product-read-contracts.ts",
   "lib/services/onboarding/sales-agent.ts",
   "lib/services/content-studio/agent-contract.ts",
   "lib/services/social/agent-post-contract.ts",

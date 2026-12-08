@@ -8,6 +8,10 @@ name: קריאייטיב (Creative OS)
 description: משרד פרסום אוטונומי — Client DNA, Strategy Stack, קונספט, ארט, הפקה, QA, טיוטה ולמידה.
 when_to_use: מודעה, קריאייטיב, באנר, ויזואל, וריאציה או קמפיין ממומן. לא הפקת סרטון חדש בלבד (generate-video), לא עריכת סרטון קיים (edit-video).
 tool_hints:
+  - get_studio_ad_library
+  - get_studio_brand_state
+  - propose_studio_brand_change
+  - get_image_production_status
   - check_client_dna
   - scan_and_fill_site_data
   - resolve_offer_assets

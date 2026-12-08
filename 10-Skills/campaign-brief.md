@@ -8,6 +8,8 @@ name: אפיון קמפיין
 description: יצירת מודעה בשיחה — בריף משותף, נכסים וקופי מדויקים, תצוגה נקייה ואישור פרסום סופי.
 when_to_use: קמפיין חדש / לידים / "מה כדאי לפרסם" / הצעה לפרסום ממומן. לא ליווי קמפיין קיים (ads), לא אופטימיזציה (ppc-optimization).
 tool_hints:
+  - get_campaign_presets
+  - propose_campaign_draft_operation
   - get_ads_budget_context
   - get_campaign_health
   - update_ads_campaign_status

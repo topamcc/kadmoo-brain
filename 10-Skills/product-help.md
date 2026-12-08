@@ -9,6 +9,8 @@ description: איתור יכולות Kadmoo, בדיקת מצב חי ויצירת
 when_to_use: "איפה נמצא פיצ'ר, האם הגדרה פעילה, על איזה מייל נשלחות התראות, הדלקה או כיבוי של הגדרה, כפתור, צ'קבוקס או עזרה בתפעול Kadmoo"
 tool_hints:
   - find_product_capability
+  - get_customer_review_form
+  - get_public_search_results
   - get_product_settings
   - propose_product_setting_change
 ---
