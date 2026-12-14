@@ -19,7 +19,7 @@ tool_hints:
 
 # דפי נחיתה
 
-מחלקה: [[06-content-studio]] · קופי: [[landing-copy-frameworks]] · טופס: [[lead-form-rules]]
+מומחה מוביל: [[landing-conversion-expert]] · מחלקה: [[06-content-studio]] · קופי: [[landing-copy-frameworks]] · טופס: [[lead-form-rules]]
 
 1. create_landing_page — בוחרים אתר והצעה ומחברים את ספר המותג לבריף. מומחה הדפים מיישם את [[landing-copy-frameworks]] ואת [[lead-form-rules]]. הצילום מתבסס על הנחיות הסטודיו, תמונות הייחוס ותוכן החלק שבו הוא מופיע. היצירה מתבצעת ברקע אחרי כרטיס האישור.
 2. list_landing_pages — רשימה
